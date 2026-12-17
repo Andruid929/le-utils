@@ -63,7 +63,7 @@ public final class LeUtils {
 
             return version.trim();
 
-        } catch (IOException e) {
+        } catch (IOException ignored) {
             return FALLBACK_VERSION;
         }
     }
